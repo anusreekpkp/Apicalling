@@ -1,0 +1,58 @@
+<div class="container mt-5 mb-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-8 col-md-10">
+      <div class="card shadow-sm border-0">
+        <div class="card-header bg-primary text-white text-center py-4">
+          <h2 class="fw-bold mb-0">Contact Us</h2>
+          <p class="mb-0 mt-2">We're here to help with your orders and inquiries</p>
+        </div>
+        
+        <div class="card-body p-4 p-md-5">
+          <form>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="fullName" class="form-label fw-semibold">Full Name</label>
+                <input type="text" class="form-control" id="fullName" placeholder="John Doe" required>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label fw-semibold">Email Address</label>
+                <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+              </div>
+
+              <div class="col-md-12">
+                <label for="orderId" class="form-label fw-semibold">Order ID <span class="text-muted fw-normal">(Optional)</span></label>
+                <input type="text" class="form-control" id="orderId" placeholder="e.g., #ORD-7890">
+                <div class="form-text">Please include this if your question is about a specific order.</div>
+              </div>
+
+              <div class="col-md-12">
+                <label for="inquiryType" class="form-label fw-semibold">Reason for Inquiry</label>
+                <select class="form-select" id="inquiryType" required>
+                  <option selected disabled value="">Choose a topic...</option>
+                  <option value="order_status">Order Status</option>
+                  <option value="product_info">Product Information</option>
+                  <option value="returns">Returns & Refunds</option>
+                  <option value="shipping">Shipping & Delivery</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="col-12">
+                <label for="message" class="form-label fw-semibold">Message</label>
+                <textarea class="form-control" id="message" rows="5" placeholder="How can we assist you today?" required></textarea>
+              </div>
+
+              <div class="col-12 mt-4">
+                <button type="submit" class="btn btn-primary w-100 py-2 fw-bold">Send Message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <div class="card-footer bg-light text-center py-3">
+          <small class="text-muted">Customer Support: support@nestdigital.com | +91 123 456 7890</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
