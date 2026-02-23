@@ -25,7 +25,6 @@
   border-bottom: 2px solid #0d2b52;
 }
 
-/* ================= BRAND ================= */
 .brand-box {
   display: flex;
   align-items: center;
@@ -37,21 +36,3 @@
   letter-spacing: 1px;
   color: var(--primary);
 }
-
-/* ================= HERO ================= */
-/* .hero-text {
-  background: rgba(11, 79, 108, 0.75);
-  padding: 18px 28px;
-  border-radius: 6px;
-}
-
-.hero-text h5 {
-  font-weight: 600;
-}
-
-.hero-text p {
-  font-size: 12px;
-  letter-spacing: 1.5px;
-  margin: 0;
-} */
-

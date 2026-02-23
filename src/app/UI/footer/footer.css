@@ -1,0 +1,7 @@
+.footer-link:hover {
+    color: #fff !important;
+}
+.form-control:focus {
+    box-shadow: none;
+    border-color: #fff;
+}

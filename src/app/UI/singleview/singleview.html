@@ -1,0 +1,33 @@
+<div class="container mt-5 d-flex justify-content-center">
+  @if (singleproduct) {
+    <div class="card mb-3 shadow-lg border-0" style="max-width: 1000px;">
+      <div class="row g-0">
+        <div class="col-md-5 d-flex align-items-center justify-content-center p-5 bg-white">
+          <img [src]="singleproduct.image" class="img-fluid rounded-start" alt="Product image" style="max-height: 400px; object-fit: contain;">
+        </div>
+        <div class="col-md-7">
+          <div class="card-body p-5">
+            <small class="text-uppercase text-muted fw-bold">{{ singleproduct.category }}</small>
+            <h2 class="card-title mt-2 mb-3 display-6 fw-bold">{{ singleproduct.title }}</h2>
+            
+            <p class="card-text lead text-muted" style="font-size: 1rem;">{{ singleproduct.description }}</p>
+            
+            <h3 class="card-text fw-bold text-dark my-4">₹{{ singleproduct.price }}</h3>
+            
+            <div class="d-flex gap-3">
+                <button class="btn btn-outline-dark btn-lg px-4 rounded-0">Add to Cart</button>
+                <button class="btn btn-dark btn-lg px-4 rounded-0">Buy Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  } @else {
+    <div class="text-center mt-5">
+        <div class="spinner-border" role="status">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+        <p class="mt-2">Loading product details...</p>
+    </div>
+  }
+</div>
